@@ -424,6 +424,17 @@ sections:
   - id: preprints
     title: Preprints
     items:
+      - authors: "Jarallah, Y.; Alburez-Gutierrez, D.; Acosta, E.; Aburto, J. M.; Jamaluddine, Z."
+        key: "jarallah2026political"
+        topic: "conflict"
+        year: "2026"
+        title: "Political Violence and Family Bereavement in Gaza, 2000–2025"
+        venue: "SocArXiv"
+        doi: "10.31235/osf.io/vuk8x_v1"
+        doi_url: "https://doi.org/10.31235/osf.io/vuk8x_v1"
+        pdf: "2026_Jarallah_bereavement-Gaza.pdf"
+        code: "https://github.com/alburezg/gaza_bereavement"
+        notes: "Joint first authorship with Y. Jarallah and E. Acosta"
       - authors: "Adhikari, S.; Goli, S.; KC, S.; Alburez-Gutierrez, D."
         key: "adhikari2026india"
         topic: "kinship"
