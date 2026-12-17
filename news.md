@@ -1,7 +1,6 @@
 ---
 layout: page
 title: News
-subtitle: Recent papers, talks and changes to this website
 permalink: /news/
 ref: news
 ---

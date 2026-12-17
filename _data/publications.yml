@@ -444,6 +444,7 @@ sections:
         doi: "10.31235/osf.io/byzuc_v1"
         doi_url: "https://doi.org/10.31235/osf.io/byzuc_v1"
         pdf: "2026_Alburez-Gutierrez_DemoKin-R-package.pdf"
+        code: "https://github.com/IvanWilli/DemoKin"
         notes: "Joint first authorship with I. Williams"
       - authors: "Sosa-Bonilla, M. C.; García-Guerrero, V. M.; Alburez-Gutierrez, D."
         key: "sosabonilla2026homicidal"
