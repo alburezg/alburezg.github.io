@@ -809,6 +809,7 @@ a:focus {
 
 .featured-research,
 .featured-video,
+.latest-news,
 .pub-section {
   border-top: 1px solid var(--line);
   padding-top: 18px;
@@ -1762,4 +1763,58 @@ a:focus {
   .theme-toggle {
     padding-left: 6px;
   }
+}
+
+/* --- News (news.md, home page) --- */
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 12px 0 0;
+  max-width: 92ch;
+}
+
+.news-item {
+  display: flex;
+  gap: 18px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.news-item:last-child {
+  border-bottom: 0;
+}
+
+.news-date {
+  flex: 0 0 9.5em;
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.8em;
+  line-height: 2;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.news-text a {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .news-item {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .news-date {
+    flex-basis: auto;
+    line-height: 1.5;
+  }
+}
+
+/* Publication reached from a news link (/publications/#key) */
+.pub-item {
+  scroll-margin-top: 90px;
+}
+
+.pub-item:target {
+  background: var(--tag);
+  box-shadow: 0 0 0 8px var(--tag);
+  border-radius: 2px;
 }

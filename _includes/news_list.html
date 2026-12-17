@@ -1,0 +1,25 @@
+{% comment %}
+  News items from _data/news.yml, newest first, in the page language.
+  include.limit: how many to show (default 50).
+{% endcomment %}
+{% assign t = site.data.i18n[page.lang] %}
+{% assign news_lang = page.lang | default: "en" %}
+{% assign news_limit = include.limit | default: 50 %}
+{% assign news_items = site.data.news | sort: "date" | reverse %}
+<ul class="news-list">
+  {% for item in news_items limit: news_limit %}
+    {% assign parts = item.date | split: "-" %}
+    {% assign month_index = parts[1] | plus: 0 | minus: 1 %}
+    {% if parts.size == 3 %}
+      {% assign day = parts[2] | plus: 0 | append: "" %}
+      {% assign shown_date = t.date_day | replace: "Y", parts[0] | replace: "D", day | replace: "M", t.months[month_index] %}
+    {% else %}
+      {% assign shown_date = t.date_month | replace: "Y", parts[0] | replace: "M", t.months[month_index] %}
+    {% endif %}
+    {% assign text = item[news_lang] | default: item.en %}
+    <li class="news-item">
+      <time class="news-date" datetime="{{ item.date }}">{{ shown_date }}</time>
+      <div class="news-text">{{ text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>
+    </li>
+  {% endfor %}
+</ul>

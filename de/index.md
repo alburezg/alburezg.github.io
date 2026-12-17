@@ -23,5 +23,7 @@ permalink: /de/
     </p>
   </section>
 
+  {% include latest_news.html %}
+
   {% include selected_publications.html %}
 </div>

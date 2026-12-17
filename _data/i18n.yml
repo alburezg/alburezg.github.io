@@ -11,6 +11,8 @@ en:
   short: "EN"
   prefix: ""
   nav:
+    - label: "News"
+      url: "/news/"
     - label: "Publications"
       children:
         - label: "All publications"
@@ -39,6 +41,11 @@ en:
   back_to_top: "Back to top"
   selected_publications: "Selected Publications"
   view_full_list: "View full publications list"
+  latest_news: "Latest News"
+  all_news: "All news"
+  months: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+  date_day: "D M Y"
+  date_month: "M Y"
   contact: "Contact"
   doi: "DOI"
   link: "Link"
@@ -87,6 +94,8 @@ es:
   short: "ES"
   prefix: "/es"
   nav:
+    - label: "Novedades"
+      url: "/es/news/"
     - label: "Publicaciones"
       children:
         - label: "Todas las publicaciones"
@@ -115,6 +124,11 @@ es:
   back_to_top: "Volver arriba"
   selected_publications: "Publicaciones seleccionadas"
   view_full_list: "Ver la lista completa de publicaciones"
+  latest_news: "Novedades recientes"
+  all_news: "Todas las novedades"
+  months: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+  date_day: "D de M de Y"
+  date_month: "M de Y"
   contact: "Contacto"
   doi: "DOI"
   link: "Enlace"
@@ -163,6 +177,8 @@ de:
   short: "DE"
   prefix: "/de"
   nav:
+    - label: "Aktuelles"
+      url: "/de/news/"
     - label: "Publikationen"
       children:
         - label: "Alle Publikationen"
@@ -191,6 +207,11 @@ de:
   back_to_top: "Nach oben"
   selected_publications: "Ausgewählte Publikationen"
   view_full_list: "Vollständige Publikationsliste"
+  latest_news: "Aktuelles"
+  all_news: "Alle Neuigkeiten"
+  months: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+  date_day: "D. M Y"
+  date_month: "M Y"
   contact: "Kontakt"
   doi: "DOI"
   link: "Link"

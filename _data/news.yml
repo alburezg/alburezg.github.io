@@ -1,0 +1,112 @@
+# News: short first-person updates, shown newest first on /news/ (up to 50)
+# and on the home page (latest 3). See CLAUDE.md, "News".
+#
+# date: "YYYY-MM-DD", or "YYYY-MM" when only the month is known (shown as
+#   month and year). Quote it. Use the date of the event itself (preprint
+#   posted, paper published online, talk given); use the day the change went
+#   on the site only when the event date is unknown (e.g. an acceptance) and
+#   for changes to the site itself.
+# en / es / de: one sentence or two, in Markdown. Publication titles,
+#   author names, venues and talk titles are never translated. Link a
+#   publication to its entry on the same-language page
+#   (/publications/#key, /es/publications/#key, /de/publications/#key).
+
+- date: "2026-12-17"
+  en: "New preprint with I. Williams, J. Butterick, H. Caswell, S. Jiang, B.-S. Schlüter and X. Song: [DemoKin: An R package for formal kinship modeling](/publications/#alburezgutierrez2026demokin). It presents version 1.2.0 of DemoKin and shows how to use it."
+  es: "Nuevo preprint con I. Williams, J. Butterick, H. Caswell, S. Jiang, B.-S. Schlüter y X. Song: [DemoKin: An R package for formal kinship modeling](/es/publications/#alburezgutierrez2026demokin). Presenta la versión 1.2.0 de DemoKin y muestra cómo usarla."
+  de: "Neues Preprint mit I. Williams, J. Butterick, H. Caswell, S. Jiang, B.-S. Schlüter und X. Song: [DemoKin: An R package for formal kinship modeling](/de/publications/#alburezgutierrez2026demokin). Es stellt Version 1.2.0 von DemoKin vor und zeigt, wie man das Paket verwendet."
+
+- date: "2026-12-02"
+  en: "New preprint with Y. Jarallah, E. Acosta, J. M. Aburto and Z. Jamaluddine: [Political Violence and Family Bereavement in Gaza, 2000–2025](/publications/#jarallah2026political)."
+  es: "Nuevo preprint con Y. Jarallah, E. Acosta, J. M. Aburto y Z. Jamaluddine: [Political Violence and Family Bereavement in Gaza, 2000–2025](/es/publications/#jarallah2026political)."
+  de: "Neues Preprint mit Y. Jarallah, E. Acosta, J. M. Aburto und Z. Jamaluddine: [Political Violence and Family Bereavement in Gaza, 2000–2025](/de/publications/#jarallah2026political)."
+
+- date: "2026-11-24"
+  en: "New preprint with M. C. Sosa-Bonilla and V. M. García-Guerrero on children who lose a parent to homicide in Mexico: [Homicidal violence and childhood bereavement in Mexico: Parental loss and kinship inequalities 2000–2024](/publications/#sosabonilla2026homicidal)."
+  es: "Nuevo preprint con M. C. Sosa-Bonilla y V. M. García-Guerrero sobre niñas y niños que pierden a su madre o padre por homicidio en México: [Homicidal violence and childhood bereavement in Mexico: Parental loss and kinship inequalities 2000–2024](/es/publications/#sosabonilla2026homicidal)."
+  de: "Neues Preprint mit M. C. Sosa-Bonilla und V. M. García-Guerrero über Kinder, die in Mexiko einen Elternteil durch Tötungsdelikte verlieren: [Homicidal violence and childhood bereavement in Mexico: Parental loss and kinship inequalities 2000–2024](/de/publications/#sosabonilla2026homicidal)."
+
+- date: "2026-10-28"
+  en: "[Leaving for life: Using online crowd-sourced genealogies to estimate the migrant mortality advantage for the United Kingdom and Ireland](/publications/#pojmanacceptedleaving), with E. Pojman, D. Mwedzi, O. Olaya Bucaro, S. Zhang, M. Chong and M. Alexander, has been accepted in *Population Research and Policy Review*."
+  es: "[Leaving for life: Using online crowd-sourced genealogies to estimate the migrant mortality advantage for the United Kingdom and Ireland](/es/publications/#pojmanacceptedleaving), con E. Pojman, D. Mwedzi, O. Olaya Bucaro, S. Zhang, M. Chong y M. Alexander, ha sido aceptado en *Population Research and Policy Review*."
+  de: "[Leaving for life: Using online crowd-sourced genealogies to estimate the migrant mortality advantage for the United Kingdom and Ireland](/de/publications/#pojmanacceptedleaving), mit E. Pojman, D. Mwedzi, O. Olaya Bucaro, S. Zhang, M. Chong und M. Alexander, wurde in *Population Research and Policy Review* angenommen."
+
+- date: "2026-10-25"
+  en: "New preprint on bioRxiv with R. Mondal, H. Caswell and R. Salguero-Gómez: [Sensitivity of Stochastic Growth Rate and Lifetime Reproductive Output to Kin Effects: A Nonlinear Feedback Model](/publications/#mondal2026sensitivity)."
+  es: "Nuevo preprint en bioRxiv con R. Mondal, H. Caswell y R. Salguero-Gómez: [Sensitivity of Stochastic Growth Rate and Lifetime Reproductive Output to Kin Effects: A Nonlinear Feedback Model](/es/publications/#mondal2026sensitivity)."
+  de: "Neues Preprint auf bioRxiv mit R. Mondal, H. Caswell und R. Salguero-Gómez: [Sensitivity of Stochastic Growth Rate and Lifetime Reproductive Output to Kin Effects: A Nonlinear Feedback Model](/de/publications/#mondal2026sensitivity)."
+
+- date: "2026-10"
+  en: "I took part in the [panel](/public-engagement/#lectures) “The Long Shadow of Trauma after Conflict and Violence: Psychological, Demographic, and Political Perspectives”, organised by the Einstein Center Population Diversity and the WZB Berlin Social Science Center in Berlin."
+  es: "Participé en el [panel](/es/public-engagement/#lectures) “The Long Shadow of Trauma after Conflict and Violence: Psychological, Demographic, and Political Perspectives”, organizado por el Einstein Center Population Diversity y el WZB Berlin Social Science Center en Berlín."
+  de: "Ich habe an der [Podiumsdiskussion](/de/public-engagement/#lectures) „The Long Shadow of Trauma after Conflict and Violence: Psychological, Demographic, and Political Perspectives“ des Einstein Center Population Diversity und des WZB Berlin Social Science Center in Berlin teilgenommen."
+
+- date: "2026-10-23"
+  en: "This website is now also available in [Spanish](/es/) and [German](/de/)."
+  es: "Este sitio web ahora también está disponible en [español](/es/) y [alemán](/de/), además de en [inglés](/)."
+  de: "Diese Website gibt es jetzt auch auf [Deutsch](/de/) und [Spanisch](/es/), neben [Englisch](/)."
+
+- date: "2026-10-23"
+  en: "New on this website: a page for each [project](/projects/) of my Kinship Inequalities Research Group, a list of [publications by topic](/publications/topics/), and a dark theme."
+  es: "Novedades en este sitio web: una página para cada [proyecto](/es/projects/) de mi grupo de investigación Kinship Inequalities, una lista de [publicaciones por tema](/es/publications/topics/) y un modo oscuro."
+  de: "Neu auf dieser Website: eine Seite für jedes [Projekt](/de/projects/) meiner Forschungsgruppe Kinship Inequalities, eine Liste der [Publikationen nach Thema](/de/publications/topics/) und ein dunkles Design."
+
+- date: "2026-09-20"
+  en: "New [Public Engagement](/public-engagement/) page, with media coverage of my research and the public lectures and panels I have given."
+  es: "Nueva página de [Divulgación](/es/public-engagement/), con la cobertura de mi investigación en los medios y las conferencias y paneles públicos en los que he participado."
+  de: "Neue Seite [Öffentlichkeitsarbeit](/de/public-engagement/) mit Medienberichten über meine Forschung und meinen öffentlichen Vorträgen und Podiumsdiskussionen."
+
+- date: "2026-09-10"
+  en: "New preprint with I. Williams: [Vertical kinship distribution at the population level: a Mamushka approximation](/publications/#williams2026vertical)."
+  es: "Nuevo preprint con I. Williams: [Vertical kinship distribution at the population level: a Mamushka approximation](/es/publications/#williams2026vertical)."
+  de: "Neues Preprint mit I. Williams: [Vertical kinship distribution at the population level: a Mamushka approximation](/de/publications/#williams2026vertical)."
+
+- date: "2026-09-09"
+  en: "New preprint with I. Williams: [Towards a demographic analysis of kinship bereavement](/publications/#williams2026demographic)."
+  es: "Nuevo preprint con I. Williams: [Towards a demographic analysis of kinship bereavement](/es/publications/#williams2026demographic)."
+  de: "Neues Preprint mit I. Williams: [Towards a demographic analysis of kinship bereavement](/de/publications/#williams2026demographic)."
+
+- date: "2026-09-09"
+  en: "Our paper with A. Colasurdo and C. Mulder is out in *Comparative Population Studies*: [The Role of Migration History and Household Structure in Internal Migration: Evidence from the Netherlands, 1850-1940](/publications/#colasurdo2026role)."
+  es: "Publicamos nuestro artículo con A. Colasurdo y C. Mulder en *Comparative Population Studies*: [The Role of Migration History and Household Structure in Internal Migration: Evidence from the Netherlands, 1850-1940](/es/publications/#colasurdo2026role)."
+  de: "Unser Artikel mit A. Colasurdo und C. Mulder ist in *Comparative Population Studies* erschienen: [The Role of Migration History and Household Structure in Internal Migration: Evidence from the Netherlands, 1850-1940](/de/publications/#colasurdo2026role)."
+
+- date: "2026-09"
+  en: "I gave the opening [keynote](/public-engagement/#lectures) of the UNFPA *Cátedra permanente sobre desarrollo y resiliencia demográfica* in San Salvador: “Demographic Dynamics in a World in Transformation: New Scenarios for Societies and Development”."
+  es: "Di la [conferencia magistral](/es/public-engagement/#lectures) inaugural de la *Cátedra permanente sobre desarrollo y resiliencia demográfica* del UNFPA en San Salvador: “Demographic Dynamics in a World in Transformation: New Scenarios for Societies and Development”."
+  de: "Ich habe die Eröffnungs-[Keynote](/de/public-engagement/#lectures) der UNFPA-*Cátedra permanente sobre desarrollo y resiliencia demográfica* in San Salvador gehalten: „Demographic Dynamics in a World in Transformation: New Scenarios for Societies and Development“."
+
+- date: "2026-09"
+  en: "I gave a [keynote](/public-engagement/#lectures) at the workshop *Unequal War: Demographic and Social-Historical Perspectives* at Tampere University, Finland: “Quantifying Bereavement: Kinship Memory after Mass Violence”."
+  es: "Di una [conferencia magistral](/es/public-engagement/#lectures) en el taller *Unequal War: Demographic and Social-Historical Perspectives* de la Universidad de Tampere, Finlandia: “Quantifying Bereavement: Kinship Memory after Mass Violence”."
+  de: "Ich habe eine [Keynote](/de/public-engagement/#lectures) beim Workshop *Unequal War: Demographic and Social-Historical Perspectives* an der Universität Tampere, Finnland, gehalten: „Quantifying Bereavement: Kinship Memory after Mass Violence“."
+
+- date: "2026-09"
+  en: "New MPIDR Working Paper with S. Adhikari, S. Goli and S. KC: [India's ageing population faces unequal future kin-based support](/publications/#adhikari2026india)."
+  es: "Nuevo MPIDR Working Paper con S. Adhikari, S. Goli y S. KC: [India's ageing population faces unequal future kin-based support](/es/publications/#adhikari2026india)."
+  de: "Neues MPIDR Working Paper mit S. Adhikari, S. Goli und S. KC: [India's ageing population faces unequal future kin-based support](/de/publications/#adhikari2026india)."
+
+- date: "2026-07-30"
+  en: "Our paper with L. Calderón-Bernal, M. Kolk and E. Zagheni is out in *Population Studies*: [Assessing the Agreement between Microsimulated and Register-Based Kin Counts in Sweden](/publications/#calderonbernal2026assessing)."
+  es: "Publicamos nuestro artículo con L. Calderón-Bernal, M. Kolk y E. Zagheni en *Population Studies*: [Assessing the Agreement between Microsimulated and Register-Based Kin Counts in Sweden](/es/publications/#calderonbernal2026assessing)."
+  de: "Unser Artikel mit L. Calderón-Bernal, M. Kolk und E. Zagheni ist in *Population Studies* erschienen: [Assessing the Agreement between Microsimulated and Register-Based Kin Counts in Sweden](/de/publications/#calderonbernal2026assessing)."
+
+- date: "2026-07-06"
+  en: "New preprint with M. Moretti, N. Balbo and M. Tosi: [Disability in the Kinship Network: Population-Level Exposure to Kin with Disability across Ages in Europe](/publications/#moretti2026disability)."
+  es: "Nuevo preprint con M. Moretti, N. Balbo y M. Tosi: [Disability in the Kinship Network: Population-Level Exposure to Kin with Disability across Ages in Europe](/es/publications/#moretti2026disability)."
+  de: "Neues Preprint mit M. Moretti, N. Balbo und M. Tosi: [Disability in the Kinship Network: Population-Level Exposure to Kin with Disability across Ages in Europe](/de/publications/#moretti2026disability)."
+
+- date: "2026-05-25"
+  en: "Our paper with F. Becca and A. Esteve is out in *Population and Development Review*: [The Living Arrangements of Single Mothers in Latin America: Stratification by Education and Partnership Status](/publications/#becca2026living)."
+  es: "Publicamos nuestro artículo con F. Becca y A. Esteve en *Population and Development Review*: [The Living Arrangements of Single Mothers in Latin America: Stratification by Education and Partnership Status](/es/publications/#becca2026living)."
+  de: "Unser Artikel mit F. Becca und A. Esteve ist in *Population and Development Review* erschienen: [The Living Arrangements of Single Mothers in Latin America: Stratification by Education and Partnership Status](/de/publications/#becca2026living)."
+
+- date: "2026-05"
+  en: "New report with E. Acosta, I. Chen and A. C. Gómez-Ugarte in *Perspectives Demogràfiques* (Centre d'Estudis Demogràfics): [War, So Much War... Death, How Much Death: Two Years of Demographic Collapse in Gaza](/publications/#acosta2026war)."
+  es: "Nuevo informe con E. Acosta, I. Chen y A. C. Gómez-Ugarte en *Perspectives Demogràfiques* (Centre d'Estudis Demogràfics): [War, So Much War... Death, How Much Death: Two Years of Demographic Collapse in Gaza](/es/publications/#acosta2026war)."
+  de: "Neuer Bericht mit E. Acosta, I. Chen und A. C. Gómez-Ugarte in *Perspectives Demogràfiques* (Centre d'Estudis Demogràfics): [War, So Much War... Death, How Much Death: Two Years of Demographic Collapse in Gaza](/de/publications/#acosta2026war)."
+
+- date: "2026-04"
+  en: "New MPIDR Working Paper with E. Pojman and C. Hong: [Queer family matters: estimates of queer kinship in the United States](/publications/#pojman2026queer)."
+  es: "Nuevo MPIDR Working Paper con E. Pojman y C. Hong: [Queer family matters: estimates of queer kinship in the United States](/es/publications/#pojman2026queer)."
+  de: "Neues MPIDR Working Paper mit E. Pojman und C. Hong: [Queer family matters: estimates of queer kinship in the United States](/de/publications/#pojman2026queer)."

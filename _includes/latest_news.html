@@ -1,0 +1,7 @@
+{% comment %} The three latest news items on each language's home page {% endcomment %}
+{% assign t = site.data.i18n[page.lang] %}
+<section class="latest-news">
+  <h2>{{ t.latest_news }}</h2>
+  {% include news_list.html limit=3 %}
+  <p><a href="{{ t.prefix | append: '/news/' | relative_url }}">{{ t.all_news }}</a></p>
+</section>

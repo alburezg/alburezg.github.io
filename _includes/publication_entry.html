@@ -1,4 +1,4 @@
-<li class="pub-item">
+<li class="pub-item" id="{{ include.item.key }}">
   {% comment %} Labels follow the page language; titles, authors, venues, abstracts and BibTeX stay as published {% endcomment %}
   {% assign entry_lang = page.lang | default: "en" %}
   {% assign t = site.data.i18n[entry_lang] %}
